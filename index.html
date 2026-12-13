@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
-    <title>JOHN PATRICK DECANO | Geometric Modelling Portfolio</title>
+    <title>JOHN PATRICK DECANO | Computer Animation Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
@@ -100,7 +100,7 @@
             </h1>
             <p class="hero-description">
                 Bachelor of Science in Computer Science Block A - 2 <br>
-                Geometric Modelling | Perspective & 3D Visualizations
+                Cs Elective 2: Graphics and Visual Computing ( Computer Animation )
             </p>
             <div class="hero-buttons">
                 <a href="#portfolio" class="btn-primary">View Work <i class="fas fa-arrow-right"></i></a>
@@ -128,8 +128,8 @@
                     <div class="card-content">
                         <p><strong>Full Name</strong><br>John Patrick D. Decano</p>
                         <p><strong>Course</strong><br>BS Computer Science</p>
-                        <p><strong>Subject</strong><br>CS Elective 1: Geometric Modelling</p>
-                        <p><strong>Schedule</strong><br>Monday & Wednesday | 05:30 PM - 07:00 PM</p>
+                        <p><strong>Subject</strong><br>Cs Elective 2: Graphics and Visual Computing ( Computer Animation )</p>
+                        <p><strong>Schedule</strong><br>Monday & Wednesday | 11:30 AM - 1:00 PM</p>
                     </div>
                 </div>
                 <div class="about-card">
@@ -158,14 +158,13 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-tag">Portfolio</span>
-                <h2 class="section-title">2nd Year - 2nd Sem<br>Activities</h2>
+                <h2 class="section-title">3rd Year - 1st Sem</h2>
             </div>
 
             <div class="portfolio-tabs">
-                <button class="tab-btn active" data-term="premid">Premid</button>
+                <button class="tab-btn active" data-term="prelim">Prelim</button>
                 <button class="tab-btn" data-term="midterm">Midterm</button>
-                <button class="tab-btn" data-term="prefinal">Prefinal</button>
-                <button class="tab-btn" data-term="final">Final</button>
+                <button class="tab-btn" data-term="prefinalFinal">Prefinal &amp; Final</button>
             </div>
 
             <div id="projects-container" class="projects-grid"></div>
@@ -241,51 +240,22 @@
 
         // PROJECT DATA - Using "Prefinal" (capital P) to match your folder
         const projectsData = {
-            premid: [
-                { name: 'Activity 101', desc: 'Shapes and Forms - Foundational geometry and volumetric exploration.', image: 'Activity 101 (Shapes and Forms 101).png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 101', desc: 'Shapes and Forms - Foundational geometry and volumetric exploration.', image: 'Activity 101 (Shapes and Forms 101) prt2.png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 102', desc: 'Working with Vanishing Points - One and two-point perspective techniques.', image: 'Activity 102 (Working with Vanishing Points).png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 102', desc: 'Working with Vanishing Points - One and two-point perspective techniques.', image: 'Activity 102 (Working with Vanishing Points) prt 2.png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 102', desc: 'Working with Vanishing Points - One and two-point perspective techniques.', image: 'Activity 102 (Working with Vanishing Points) prt 3.png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 103', desc: '(Constructing Basic Forms , Division & Multiplication).', image: 'Activity 103 (Constructing Basic Forms , Division & Multiplication).png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 103', desc: '(Constructing Basic Forms , Division & Multiplication).', image: 'Activity 103 (Constructing Basic Forms , Division & Multiplication) prt 2.png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 103', desc: '(Constructing Basic Forms , Division & Multiplication).', image: 'Activity 103 (Constructing Basic Forms , Division & Multiplication) prt 3.png', folder: 'premid', isPlaceholder: false },
-                { name: 'Activity 104', desc: '(Constructing Basic Forms , Division & Multiplication).', image: 'Activity 104 (Constructing Basic Forms , Division & Multiplication).png', folder: 'premid', isPlaceholder: false },
-                { name: 'Premid Exam', desc: 'Final premid assessment covering perspective systems and shading.', image: 'PREMID EXAM LAST PART.jpg', folder: 'premid', isPlaceholder: false }
+            prelim: [
+                { name: 'Character Model', desc: 'Character model sheet showing the character in five different poses and angles.', image: 'character-model.jpg', folder: 'prelim' },
+                { name: 'Module 1', desc: 'Illustrate the following and tell the animation principle used (items 1 and 2).', image: 'module-1.jpg', folder: 'prelim' },
+                { name: 'Module 1.1', desc: 'Illustrate the following and tell the animation principle used (items 3 and 4).', image: 'module-1-1.jpg', folder: 'prelim' }
             ],
             midterm: [
-                { name: 'Activity 104', desc: '(Draw a Modern House ).', image: 'Activity 104 (Draw a Modern House ).png', folder: 'midterm', isPlaceholder: false },
-                { name: 'Activity 105', desc: 'Advanced digital drawing techniques in perspective.', image: 'Activity 105  Digital Drawing (Perspective Drawing 1,2 and 3).png', folder: 'midterm', isPlaceholder: false },
-                { name: 'Activity 105', desc: 'Advanced digital drawing techniques in perspective.', image: 'Activity 105  Digital Drawing (Perspective Drawing 1,2 and 3) prt 2.png', folder: 'midterm', isPlaceholder: false },
-                { name: 'Activity 105', desc: 'Advanced digital drawing techniques in perspective.', image: 'Activity 105  Digital Drawing (Perspective Drawing 1,2 and 3) prt 3.png', folder: 'midterm', isPlaceholder: false },
-                { name: 'Activity 106', desc: 'Digital Drawing (Modern House).', image: 'Activity 106  Digital Drawing (Modern House).png', folder: 'midterm', isPlaceholder: false },
-                { name: 'Midterm Exam - Last Part', desc: 'Comprehensive exam section covering advanced perspective grids, shadow projection, and spatial analysis.', image: 'MIDTERM (Last part).jpg', folder: 'midterm', isPlaceholder: false }
+                { name: 'A Man Playing Golf (Storyboard)', desc: 'Six-frame storyboard of a golf swing, from address to follow-through.', image: 'man-playing-golf-storyboard.jpg', folder: 'midterm' },
+                { name: 'Bouncing Ball Animation', desc: 'Bouncing ball animation showing timing, squash and stretch.', video: 'bouncing-ball-animation.mp4', folder: 'midterm', isVideo: true }
             ],
-            prefinal: [
-                { name: 'Project Updates 3D MODEL', desc: 'Initial draft version of 3D town layout with geometric foundations and urban blockouts.', image: '3D MODEL UPDATE.png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'Project Updates 3D MODEL', desc: 'Initial draft version of 3D town layout with geometric foundations and urban blockouts.', image: '3D MODEL UPDATE FRONT.png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'Project Updates 3D MODEL', desc: 'Initial draft version of 3D town layout with geometric foundations and urban blockouts.', image: '3D MODEL UPDATE SIDE.png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'TINKERCAD TUTORIAL', desc: 'Basic Task.', image: 'PROOF.png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'TINKERCAD TUTORIAL', desc: 'Basic Task.', image: 'PROOF 2.png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'DIGITAL MODERN HOUSE', desc: 'CREATE DIGITAL MODERN HOUSE USING TINKERCAD.', image: '3D MODEL(DIGITAL MODERN HOUSE).png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'DIGITAL MODERN HOUSE', desc: 'CREATE DIGITAL MODERN HOUSE USING TINKERCAD.', image: '3D MODEL( DIGITAL MODERN HOUSE) SIDE.png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'CREATE YOUR OWN LOGO', desc: 'TASK.', image: 'LOGO.jpg', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'Activity Create your own building using TINKERCAD', desc: 'Original architectural design project - custom building with unique geometric features and personal creative style.', image: 'MY OWN BUILDING (2).png', folder: 'Prefinal', isPlaceholder: false },
-                { name: 'Prefinal Exam - Last Part', desc: 'Final segment of prefinal assessment: parametric transformations, advanced 3D compositions, and axonometric projections.', image: 'PREFINAL (Last part).jpg', folder: 'Prefinal', isPlaceholder: false }
-            ],
-            final: [
-                // Geometric World REMOVED as requested
-                { name: '3D MODEL OF TOWN', desc: 'Complete detailed 3D town model featuring buildings, roads, trees, and environmental geometry. (Solo final project showcase)', image: '3D MODEL FINAL.png', folder: 'Finals', isPlaceholder: false },
-                { name: '3D MODEL OF TOWN', desc: 'Complete detailed 3D town model featuring buildings, roads, trees, and environmental geometry. (Solo final project showcase)', image: 'Screenshot (48).png', folder: 'Finals', isPlaceholder: false },
-                { name: '3D MODEL OF TOWN', desc: 'Complete detailed 3D town model featuring buildings, roads, trees, and environmental geometry. (Solo final project showcase)', image: 'Screenshot (49).png', folder: 'Finals', isPlaceholder: false },
-                { name: '3D MODEL OF TOWN', desc: 'Complete detailed 3D town model featuring buildings, roads, trees, and environmental geometry. (Solo final project showcase)', image: 'Screenshot (50).png', folder: 'Finals', isPlaceholder: false },
-                { name: '3D MODEL OF TOWN', desc: 'Complete detailed 3D town model featuring buildings, roads, trees, and environmental geometry. (Solo final project showcase)', image: 'Screenshot (53).png', folder: 'Finals', isPlaceholder: false },
-                { name: '3D MODEL OF TOWN', desc: 'Complete detailed 3D town model featuring buildings, roads, trees, and environmental geometry. (Solo final project showcase)', image: 'Screenshot (54).png', folder: 'Finals', isPlaceholder: false },
-                { name: '3D MODEL PROOF', desc: 'Video proof of the complete 3D Town Project.', video: '3D MODEL PROOF.mp4', folder: 'Finals', isVideo: true },
-                { name: 'FINAL EXAM', desc: 'EXAM ', image: 'Final Exam.jpg', folder: 'Finals', isPlaceholder: false },
-                { name: 'FINAL EXAM', desc: 'EXAM ', image: 'Final Exam Part 2.jpg', folder: 'Finals', isPlaceholder: false },
-                { name: 'FINAL EXAM', desc: 'EXAM ', image: 'Final Exam Part 3.jpg', folder: 'Finals', isPlaceholder: false },
-                { name: 'FINAL EXAM', desc: 'LAST PART', image: 'Final Exam Last Part.jpg', folder: 'Finals', isPlaceholder: false }
+            prefinalFinal: [
+                { name: 'Walking Animation', desc: 'Walk cycle character drawn frame by frame in Pencil2D.', image: 'walking-animation.png', folder: 'prefinal-final' },
+                { name: 'Running Animation', desc: 'Run cycle character drawn frame by frame in Pencil2D.', image: 'running-animation.png', folder: 'prefinal-final' },
+                { name: 'Jumping Animation', desc: 'Jump animation drawn frame by frame in Adobe Animate.', image: 'jumping-animation.png', folder: 'prefinal-final' },
+                { name: 'Walk Cycle (Looped, 10 fps)', desc: 'Final walk cycle animation, looped at 10 frames per second.', video: 'walk-cycle-looped-10fps.mp4', folder: 'prefinal-final', isVideo: true },
+                { name: 'Run Cycle (Looped, 12 fps)', desc: 'Final run cycle animation, looped at 12 frames per second.', video: 'run-cycle-looped-12fps.mp4', folder: 'prefinal-final', isVideo: true },
+                { name: 'Jump Animation', desc: 'Final jump animation exported as video.', video: 'jump-animation.mp4', folder: 'prefinal-final', isVideo: true }
             ]
         };
 
@@ -296,7 +266,7 @@
                 return `
             <div class="project-card">
                 <div class="project-image">
-                    <video controls style="width:100%; height:auto; border-radius:12px;">
+                    <video controls loop playsinline preload="metadata" style="width:100%; height:auto; border-radius:12px;">
                         <source src="./images/${project.folder}/${project.video}" type="video/mp4">
                         Your browser does not support the video tag.
                     </video>
@@ -339,7 +309,7 @@
                 container.innerHTML = '<div style="text-align: center; padding: 3rem; color: var(--text-secondary);">No projects available for this term yet.</div>';
             }
 
-            document.querySelectorAll('.project-card').forEach(card => {
+            document.querySelectorAll('.project-card[data-project]').forEach(card => {
                 card.addEventListener('click', () => {
                     const projectData = JSON.parse(card.dataset.project);
                     openFullScreenModal(projectData);
@@ -431,7 +401,7 @@
         });
 
         // Tab switching
-        let currentTerm = 'premid';
+        let currentTerm = 'prelim';
         document.querySelectorAll('.tab-btn').forEach(btn => {
             btn.addEventListener('click', () => {
                 document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
@@ -441,7 +411,7 @@
             });
         });
 
-        renderProjects('premid');
+        renderProjects('prelim');
 
         // Smooth scrolling
         document.querySelectorAll('.nav-link').forEach(link => {
@@ -477,8 +447,6 @@
         window.addEventListener('scroll', revealOnScroll);
         revealOnScroll();
 
-        console.log('✓ Portfolio loaded with correct folder: Prefinal (capital P)');
-        console.log('✓ Geometric World removed from Final');
     </script>
 </body>
 
